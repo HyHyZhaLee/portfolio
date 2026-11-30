@@ -35,7 +35,7 @@ dependencies {
     implementation("org.flywaydb:flyway-database-postgresql")
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
     // Per-visitor rate limits (PF-004 P12): token buckets held in a bounded Caffeine cache.
-    implementation("com.bucket4j:bucket4j_jdk17-core:8.22.0")
+    implementation("com.bucket4j:bucket4j_jdk17-core:8.23.0")
     implementation("com.github.ben-manes.caffeine:caffeine")
     // Bounded retry with exponential backoff for the Resend adapter (PF-006 P10): the core module only, no proxies.
     implementation("io.github.resilience4j:resilience4j-retry:2.4.0")
