@@ -33,9 +33,9 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     implementation("org.flywaydb:flyway-database-postgresql")
-    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
+    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.0")
     // Per-visitor rate limits (PF-004 P12): token buckets held in a bounded Caffeine cache.
-    implementation("com.bucket4j:bucket4j_jdk17-core:8.22.0")
+    implementation("com.bucket4j:bucket4j_jdk17-core:8.23.0")
     implementation("com.github.ben-manes.caffeine:caffeine")
     // Bounded retry with exponential backoff for the Resend adapter (PF-006 P10): the core module only, no proxies.
     implementation("io.github.resilience4j:resilience4j-retry:2.4.0")
@@ -51,7 +51,7 @@ dependencies {
     testImplementation("org.testcontainers:testcontainers-junit-jupiter")
     testImplementation("org.testcontainers:testcontainers-postgresql")
     // Stands in for Resend in integration tests (PF-006 P16); the standalone jar shades Jetty, Servlet, and Jackson.
-    testImplementation("org.wiremock:wiremock-standalone:3.13.2")
+    testImplementation("org.wiremock:wiremock-standalone:3.13.3")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
